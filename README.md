@@ -16,6 +16,7 @@ By **oasi instruments**. Made with [foma](https://github.com/konsumer/foma) on F
 - **Try it in your browser**: <https://shipbuilding.github.io/lissajous-fm1/> (the same firmware, compiled to WebAssembly)
 - **Install it**: from the page above, in Chrome or Edge
 - **Japanese manual**: [README_ja.md](README_ja.md)
+- **Cheat sheet** (one A4 page): [PDF](docs/cheatsheet.pdf) · [PNG](docs/cheatsheet.png) · Japanese: [PDF](docs/cheatsheet_ja.pdf) · [PNG](docs/cheatsheet_ja.png)
 - **Watch the demo**: [LISSAJOUS on YouTube](https://www.youtube.com/watch?v=e0TOLYV7T4E)
 
 Version **1.0**. Installing firmware is at your own risk.
