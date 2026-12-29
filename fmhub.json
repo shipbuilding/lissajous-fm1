@@ -1,0 +1,10 @@
+{
+  "what": "A complex oscillator you can see: two oscillators bend each other, and the screen draws the figure they make. Wave folding, a low-pass gate, two function generators, controlled chance and 32 patch pins, plus arp, sequencer and effects. Inspired by Buchla's instruments; not affiliated with Buchla.",
+  "displayname": "LISSAJOUS (inspired by Buchla)",
+  "author": "oasi instruments",
+  "kinds": ["synth"],
+  "play": "https://shipbuilding.github.io/lissajous-fm1/",
+  "image": "docs/card.png",
+  "color": "#5AC8FF",
+  "sounds": "none"
+}
