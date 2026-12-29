@@ -10,7 +10,7 @@ Buchlaのコンプレックスオシレーターにインスパイアされて�
 
 - **ブラウザで試す、書き込む**：<https://shipbuilding.github.io/lissajous-fm1/>（書き込みはChromeかEdge）
 - **詳しい説明（英語）**：[README.md](README.md)
-<!-- デモ動画のリンクはここ -->
+- **デモ動画**：[YouTube](https://www.youtube.com/watch?v=e0TOLYV7T4E)
 
 バージョン**1.0**。書き込みは自己責任でお願いします。
 
